@@ -15,7 +15,7 @@ A **WhiteboxTools cookbook** for terrain, hydrology, and LiDAR analysis from the
 
 ## Repository role and status
 
-**Status:** Active, public. Four example patterns are present. CI now validates all Python/shell syntax, the synthetic LAS contract, and the generated hydrology outlet shapefile. Terrain, hydrology, and LiDAR processing outputs still require validation against the fleet WhiteboxTools 2.4.0 binary.
+**Status:** Active, public. Four example patterns are present. CI checks Python/shell syntax, validates the synthetic LAS fixture, and checks the generated hydrology outlet shapefile's binary structure and expected point coordinates. It does not execute WhiteboxTools terrain, hydrology, or LiDAR algorithms; those outputs still require validation against the fleet WhiteboxTools 2.4.0 binary.
 
 **What this repository is:** WhiteboxTools patterns — see the table below.
 
@@ -58,8 +58,7 @@ whitebox-cookbook/
 ## Roadmap
 
 - Code pass: all four example directories exist; the CLI-inspection script has a static contract.
-- Validation pass (gate 3): run each pattern against the fleet WhiteboxTools 2.4.0 binary and verify exact parameters and generated outputs.
-- Validation pass (gate 3): run each pattern against the fleet WhiteboxTools 2.4.0 binary; confirm CLI flag spellings, tool parameter names, and all stated expected values
+- Validation pass (gate 3): run each pattern against the fleet WhiteboxTools 2.4.0 binary; confirm CLI flag spellings, tool parameter names, and all stated expected values.
 
 ## Contributing
 
